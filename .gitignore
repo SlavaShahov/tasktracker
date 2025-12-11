@@ -1,0 +1,29 @@
+# Binaries
+bin/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Go
+*.exe
+*.test
+*.prof
+*.out
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Config files (excluding example)
+config.yaml
+!config.example.yaml
+
+# User data
+subjects.json
